@@ -3,8 +3,9 @@ import { company } from "@/content/site";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
-    { path: "", modified: "2026-11-26" },
+    { path: "", modified: "2027-01-01" },
     { path: "/portofolio", modified: "2026-11-27" },
+    { path: "/studio", modified: "2027-01-01" },
     { path: "/p/sentra-baja-nusantara", modified: "2026-11-26" },
     { path: "/p/vektor-logistik-armada", modified: "2026-11-27" },
     { path: "/harga", modified: "2026-11-16" },
