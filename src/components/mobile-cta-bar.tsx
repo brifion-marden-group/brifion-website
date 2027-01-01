@@ -8,7 +8,7 @@ const PESAN = "Halo Brifion, saya ingin konsultasi kebutuhan aplikasi untuk usah
 
 // Tombol WhatsApp ringkas di pojok kanan bawah layar HP (disembunyikan mulai 768px lewat CSS).
 // Ikut disembunyikan saat section formulir konsultasi terlihat agar tidak dobel dengan tombol form.
-export function MobileCtaBar() {
+export function MobileCtaBar({ message = PESAN }: { message?: string }) {
   const [tersembunyi, setTersembunyi] = useState(false);
 
   useEffect(() => {
@@ -23,7 +23,7 @@ export function MobileCtaBar() {
     <div className={styles.bar} data-hidden={tersembunyi} aria-hidden={tersembunyi}>
       <a
         className={styles.button}
-        href={`${company.whatsappUrl}?text=${encodeURIComponent(PESAN)}`}
+        href={`${company.whatsappUrl}?text=${encodeURIComponent(message)}`}
         target="_blank"
         rel="noopener noreferrer"
         tabIndex={tersembunyi ? -1 : undefined}
