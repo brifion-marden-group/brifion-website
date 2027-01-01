@@ -12,6 +12,7 @@
 | `src/components/ui/icons.tsx` | Baris kemampuan paket | Ikon garis buatan sendiri |
 | `images/team/syamil.webp`, `alwi.webp`, `abdee.webp` | Kartu tim dan hero `/tentang` | Pas foto asli Muhammad Syamil Alfarizi, Imam Bahri Alwi, dan Abdee Alamsyah Noer Siyam (dikirim via WhatsApp, 17 Nov 2026), dipotong persegi 480 px, latar merah diganti krem `#f1e7d6` dengan rembg (model isnet-general-use, diproses lokal); dipublikasikan atas persetujuan |
 | `images/showcase/dashboard.webp`, `stok.webp`, `pesanan-warung.webp`, `pengiriman-hp.webp` | Section "Sistem yang kami bangun" `/tentang` | Screenshot prototype Brifion sendiri dari https://demo.brifion.com (17 Nov 2026), data simulasi |
+| `studio/*` (sampul JPG dan klip MP4) | `/studio` dan pengantar studio di beranda | Cuplikan karya orisinal Muhammad Syamil Alfarizi (8 film pendek, Pixel Oyen, Pupil Films), diberikan pemilik 1 Jan 2027. Klip tanpa suara dan dikompres; film utuh diputar dari YouTube. Bukan proyek klien |
 | `images/business-planning.webp` | Hero `/tentang` | Alena Darmel, [Pexels](https://www.pexels.com/photo/a-person-sticking-sticky-notes-on-a-paper-7706977/), lisensi Pexels; dipulihkan dari riwayat git |
 | `images/partners/dryfix.webp` | Kolaborasi `/tentang` | Logo resmi PT DryFix Solusi Indonesia dari https://dryfixwaterproofing.com/ ; dipakai atas persetujuan publikasi mitra (17 Nov 2026) |
 | `images/partners/chadpro.webp` | Kolaborasi `/tentang` | Logo resmi CHADPRO (PT Cahaya Haka) dari https://chadpro.co.id/ ; dipakai atas persetujuan publikasi mitra (17 Nov 2026) |
