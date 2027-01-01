@@ -47,6 +47,7 @@ export const nav = [
   { href: "/#untuk-siapa", label: "Untuk siapa" },
   { href: "/#cara-kerja", label: "Cara kerja" },
   { href: "/portofolio", label: "Portofolio" },
+  { href: "/studio", label: "Studio" },
   { href: "/harga", label: "Harga" },
   { href: "/tentang", label: "Tentang" },
 ] as const;
