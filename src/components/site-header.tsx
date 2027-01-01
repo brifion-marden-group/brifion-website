@@ -22,7 +22,7 @@ export function SiteHeader() {
         <Link href="/#top" onClick={followAnchor} aria-label={`${company.name}, kembali ke atas`}>
           <Image src="/brand/brifion-logo-terang.png" alt={company.name} width={1683} height={552} preload className="h-9 w-auto md:h-10" />
         </Link>
-        <nav aria-label="Navigasi utama" className="hidden items-center gap-8 lg:flex">
+        <nav aria-label="Navigasi utama" className="hidden items-center gap-6 whitespace-nowrap lg:flex xl:gap-8">
           {nav.map((item) => <Link key={item.href} href={item.href} className="text-sm font-medium text-ink transition-colors hover:text-gold-deep">{item.label}</Link>)}
         </nav>
         <div className="ml-auto mr-2 hidden items-center gap-2 md:flex lg:ml-0 lg:mr-0">

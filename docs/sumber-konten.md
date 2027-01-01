@@ -35,3 +35,7 @@ Nama file yang disebut di brief awal (`... (1)(2).pdf` dan `... (2).pdf`) tidak 
 | Gaya bahasa (kami/Anda), warna navy dan emas, tipografi sans + serif italic | Pedoman Brand hlm. 2, 5, dan 6 |
 
 Catatan: dokumen harga Brifion punya beberapa versi (29 Okt: Rp15/32/58 juta; 30 Okt: Rp8/15/25 juta; 4 Nov: Rp8/12/25 juta). Website memakai versi 4 Nov.
+
+## Studio animasi, 1 Januari 2027
+
+Copy ada di `src/content/studio.ts`. Sinopsis dan keterangan cara pembuatan mengikuti deskripsi resmi film di YouTube. Semua karya berlabel karya orisinal, bukan proyek klien. Harga layanan animasi belum resmi sehingga tidak ditampilkan. Isi video K3 disetujui tim HSE klien; halaman tidak menjanjikan kelulusan audit.

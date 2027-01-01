@@ -1,5 +1,6 @@
 import { DistributorHero, PackagesSection, BusinessTypes, CustomDevelopment, WorkProcess, Consultation } from "@/components/distributor-home";
 import { FaqSection } from "@/components/faq-section";
+import { StudioTeaser } from "@/components/studio/teaser";
 import { MobileCtaBar } from "@/components/mobile-cta-bar";
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
@@ -53,7 +54,7 @@ export default function Home() {
     <a href="#konten-utama" className="skip-link">Langsung ke konten</a>
     <SiteHeader />
     <main id="konten-utama" tabIndex={-1} className="distribution-home">
-      <DistributorHero /><PackagesSection /><BusinessTypes /><CustomDevelopment /><WorkProcess /><FaqSection /><Consultation />
+      <DistributorHero /><PackagesSection /><BusinessTypes /><CustomDevelopment /><WorkProcess /><StudioTeaser /><FaqSection /><Consultation />
     </main>
     <SiteFooter />
     <MobileCtaBar />
