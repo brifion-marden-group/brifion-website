@@ -1,7 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Manrope } from "next/font/google";
 import { company } from "@/content/site";
-import "./globals.css";
+import "../globals.css";
 
 const sans = Manrope({
   variable: "--font-manrope",

@@ -11,7 +11,7 @@ import {
   vektorSectors,
   vektorStandards,
 } from "@/content/vektor";
-import styles from "@/app/p/vektor-logistik-armada/vektor.module.css";
+import styles from "@/app/(id)/p/vektor-logistik-armada/vektor.module.css";
 
 function StarRow() {
   return (

@@ -6,7 +6,7 @@ import styles from "./faq-section.module.css";
 const PESAN = "Halo Brifion, saya punya pertanyaan tentang pembuatan aplikasi untuk usaha saya.";
 
 // FAQ beranda: pertanyaan buka-tutup (<details>), ditutup ajakan WhatsApp.
-// Data yang sama dipakai untuk structured data FAQPage di src/app/page.tsx.
+// Data yang sama dipakai untuk structured data FAQPage di src/app/(id)/page.tsx.
 export function FaqSection() {
   return (
     <section id="faq" className={`${s.section} ${styles.section}`} aria-labelledby="faq-title">

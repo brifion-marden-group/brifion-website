@@ -40,7 +40,9 @@ Formulir konsultasi tidak menyimpan data: isian disusun menjadi draf pesan `wa.m
 | `src/components/consultation-form.tsx` | Formulir menuju WhatsApp |
 | `src/components/hero-preview.module.css` | Frame browser dan kartu status di hero |
 | `src/app/globals.css` | Token Tailwind, dasar layout, hero, Tentang, konsultasi, privasi (mobile first) |
-| `src/app/harga/`, `src/app/demo/` | Halaman beserta CSS Module-nya |
+| `src/app/(id)/` | Semua halaman berbahasa Indonesia |
+| `src/app/[lang]/studio/` | Halaman studio dalam bahasa Inggris, Spanyol, Prancis, Jerman, Jepang, Mandarin, Arab; teksnya di `src/content/studio/` |
+| `src/app/(id)/harga/`, `src/app/(id)/demo/` | Halaman beserta CSS Module-nya |
 | `public/` | Logo, screenshot prototype, ilustrasi, foto (sumber di `docs/aset-visual.md`) |
 
 `next.config.ts` mengecualikan `*.module.css` dari loader Tailwind agar CSS Module tetap diproses sebagai module.
@@ -69,7 +71,7 @@ Formulir konsultasi tidak menyimpan data: isian disusun menjadi draf pesan `wa.m
 
 **Sudah**
 
-- Domain utama `https://www.brifion.com`; canonical, `robots.txt`, dan sitemap (4 halaman: `/`, `/harga`, `/demo`, `/privasi`) memakai www. Metadata per halaman lewat `src/lib/seo.ts`, gambar pratinjau dari `src/app/opengraph-image.tsx`, structured data Organization + WebSite di beranda.
+- Domain utama `https://www.brifion.com`; canonical, `robots.txt`, dan sitemap memakai www. Metadata per halaman lewat `src/lib/seo.ts`, gambar pratinjau dari `src/app/opengraph-image.tsx`, structured data Organization + WebSite di beranda.
 - Google Search Console: properti diverifikasi lewat DNS, sitemap `https://www.brifion.com/sitemap.xml` sudah dikirim dan diproses (4 halaman ditemukan), dan permintaan pengindeksan sudah diajukan.
 - Deploy Vercel untuk commit terakhir di kedua repo sudah berhasil; `demo.brifion.com` live dan tautan dari `/demo` website berfungsi.
 - Alert Dependabot `minimatch` sudah ditangani (override `minimatch` 11.0.1 di `package.json`).

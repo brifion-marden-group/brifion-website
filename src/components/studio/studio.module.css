@@ -30,7 +30,7 @@
 .play { position: absolute; left: 16px; bottom: 16px; display: grid; place-items: center; width: 52px; height: 52px; border-radius: 999px; background: #d6bb8e; color: #0f1a2b; }
 .play svg { width: 26px; height: 26px; }
 .duration { position: absolute; right: 16px; bottom: 16px; padding: 4px 9px; border-radius: 6px; background: rgba(15, 26, 43, .86); color: #fff; font-size: 13px; font-weight: 600; font-variant-numeric: tabular-nums; }
-.film h3 { margin-top: 16px; font-size: 20px; font-weight: 600; letter-spacing: -.02em; color: #0f1a2b; }
+.film :is(h3, h4) { margin-top: 16px; font-size: 20px; font-weight: 600; letter-spacing: -.02em; color: #0f1a2b; }
 .film p { margin-top: 6px; max-width: 56ch; font-size: 15px; line-height: 1.7; color: #59616a; }
 .method { max-width: 720px; margin: 44px auto 0; text-align: center; font-size: 14px; line-height: 1.8; color: #59616a; }
 .method a { font-weight: 600; color: #0f1a2b; text-decoration: underline; text-underline-offset: 4px; }
@@ -61,9 +61,53 @@
 .teaser { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; }
 .teaser img { display: block; width: 100%; height: auto; border-radius: 12px; }
 
+/* Bedah alat 3D */
+.groupTitle { margin: 0 0 20px; padding-bottom: 12px; border-bottom: 1px solid #e3e1db; font-size: 20px; font-weight: 600; letter-spacing: -.02em; color: #8a6a3c; }
+.films + .groupTitle { margin-top: 56px; }
+.afterFeature { margin-top: 44px; }
+
+/* Pilihan bahasa */
+.language button { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 0 12px; border: 1px solid #d6d4cd; border-radius: 10px; background: #fff; color: #0f1a2b; font-size: 14px; font-weight: 600; }
+.language button:hover { border-color: #0f1a2b; }
+.language svg { width: 18px; height: 18px; }
+.languageMenu { position: fixed; inset: 68px 20px auto auto; margin: 0; width: min(240px, calc(100vw - 40px)); max-height: calc(100dvh - 88px); overflow-y: auto; padding: 8px; border: 1px solid #e3e1db; border-radius: 14px; background: #fff; box-shadow: 0 18px 44px -18px rgba(15, 26, 43, .45); }
+[dir="rtl"] .languageMenu { inset: 68px auto auto 20px; }
+.languageMenu ul { list-style: none; margin: 0; padding: 0; }
+.languageMenu a { display: flex; align-items: center; min-height: 44px; padding: 0 12px; border-radius: 8px; font-size: 15px; font-weight: 500; color: #0f1a2b; }
+.languageMenu a:hover { background: #f4f2ed; }
+.languageMenu a[aria-current] { background: #f1e7d6; font-weight: 700; }
+
+/* Header dan footer versi bahasa asing */
+.intlHeader { position: sticky; top: 0; z-index: 50; border-bottom: 1px solid #e3e1db; background: #fff; }
+.intlBar { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 64px; }
+.intlBar img { width: auto; height: 36px; }
+.intlBar > div { display: flex; align-items: center; gap: 10px; }
+.intlCta { display: none; align-items: center; min-height: 44px; padding: 0 18px; border-radius: 10px; background: #0f1a2b; color: #fff; font-size: 14px; font-weight: 600; }
+.intlCta:hover { background: #2c405b; }
+.intlFooter { padding-block: 36px 96px; border-top: 1px solid #e3e1db; background: #fff; font-size: 14px; line-height: 1.7; color: #56606c; }
+.intlFoot { display: grid; gap: 20px; }
+.intlTag { font-weight: 600; color: #0f1a2b; }
+.intlFoot ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0 24px; }
+.intlFoot a { display: inline-flex; align-items: center; min-height: 44px; color: #0f1a2b; }
+.intlFoot a:hover { color: #8a6a3c; }
+
+.wideScript.wideScript * { letter-spacing: normal; }
+.wideScript.wideScript :is(h1, h2) { line-height: 1.35; }
+[dir="rtl"] .heroEyebrow, [dir="rtl"] .wideScript :is(section, div) > p:first-child { font-size: 14px; }
+
+/* Kata majemuk panjang (terutama Jerman) dipenggal, bukan keluar dari kartu. */
+.services h3, .cta h2, .film :is(h3, h4) { hyphens: auto; overflow-wrap: anywhere; }
+
 @media (min-width: 768px) {
   .hero { padding-block: 68px 76px; }
   .films { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 48px 32px; }
+  .filmsThree { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px 24px; }
+  .filmsFeature { grid-template-columns: 1fr; }
+  .filmsFeature .film { display: grid; grid-template-columns: 1.4fr 1fr; gap: 40px; align-items: center; }
+  .filmsFeature .film h3 { margin-top: 0; font-size: 28px; }
+  .intlCta { display: inline-flex; }
+  .intlFooter { padding-bottom: 36px; }
+  .intlFoot { grid-template-columns: 1fr auto; align-items: center; }
   .vertical { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; overflow: visible; margin-inline: 0; padding: 0; }
   .dark { padding-block: 96px; }
   .vertical.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }

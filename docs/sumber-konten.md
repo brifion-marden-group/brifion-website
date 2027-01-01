@@ -38,4 +38,4 @@ Catatan: dokumen harga Brifion punya beberapa versi (29 Okt: Rp15/32/58 juta; 30
 
 ## Studio animasi, 1 Januari 2027
 
-Copy ada di `src/content/studio.ts`. Sinopsis dan keterangan cara pembuatan mengikuti deskripsi resmi film di YouTube. Semua karya berlabel karya orisinal, bukan proyek klien. Harga layanan animasi belum resmi sehingga tidak ditampilkan. Isi video K3 disetujui tim HSE klien; halaman tidak menjanjikan kelulusan audit.
+Teks per bahasa ada di `src/content/studio/<bahasa>.ts`; data film di `src/content/studio/index.ts`. Terjemahan selain Indonesia dibuat dengan AI dan belum diperiksa penutur asli. Film bedah alat 3D adalah film konsep, bukan proyek klien; mixer dan pompa adalah ilustrasi umum. Sinopsis dan keterangan cara pembuatan mengikuti deskripsi resmi film di YouTube. Semua karya berlabel karya orisinal, bukan proyek klien. Harga layanan animasi belum resmi sehingga tidak ditampilkan. Isi video K3 disetujui tim HSE klien; halaman tidak menjanjikan kelulusan audit.
