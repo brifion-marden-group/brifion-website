@@ -2,11 +2,11 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { useRef, useState } from "react";
+import { useRef, useState, type ReactNode } from "react";
 import { flushSync } from "react-dom";
 import { company, cta, nav } from "@/content/site";
 
-export function SiteHeader() {
+export function SiteHeader({ extra }: { extra?: ReactNode }) {
   const [open, setOpen] = useState(false);
   const menuButton = useRef<HTMLButtonElement>(null);
   const followAnchor = () => flushSync(() => setOpen(false));
@@ -25,7 +25,8 @@ export function SiteHeader() {
         <nav aria-label="Navigasi utama" className="hidden items-center gap-6 whitespace-nowrap lg:flex xl:gap-8">
           {nav.map((item) => <Link key={item.href} href={item.href} className="text-sm font-medium text-ink transition-colors hover:text-gold-deep">{item.label}</Link>)}
         </nav>
-        <div className="ml-auto mr-2 hidden items-center gap-2 md:flex lg:ml-0 lg:mr-0">
+        {extra && <div className="ml-auto mr-2 lg:order-last lg:ml-2 lg:mr-0">{extra}</div>}
+        <div className={`${extra ? "" : "ml-auto "}mr-2 hidden items-center gap-2 md:flex lg:ml-0 lg:mr-0`}>
           <Link href="/demo" className="rounded-[10px] px-4 py-2.5 text-sm font-semibold text-navy transition-colors hover:bg-cream">Coba demo</Link>
           <Link href="/#konsultasi" className="rounded-[10px] bg-navy px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-navy-soft">{cta.header}</Link>
         </div>

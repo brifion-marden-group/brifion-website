@@ -4,7 +4,7 @@ import { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { about } from "@/content/site";
-import styles from "@/app/tentang/tentang.module.css";
+import styles from "@/app/(id)/tentang/tentang.module.css";
 import s from "@/components/ui/sections.module.css";
 
 export function AboutSystemPreview() {

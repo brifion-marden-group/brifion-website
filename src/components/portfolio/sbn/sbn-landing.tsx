@@ -11,7 +11,7 @@ import {
   sbnSectors,
   sbnStats,
 } from "@/content/sbn";
-import styles from "@/app/p/sentra-baja-nusantara/sbn.module.css";
+import styles from "@/app/(id)/p/sentra-baja-nusantara/sbn.module.css";
 
 function PillarIcon({ index }: { index: number }) {
   if (index === 0) {

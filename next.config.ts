@@ -4,6 +4,10 @@ const nextConfig: NextConfig = {
   /* config options here */
   cacheComponents: true,
   partialPrefetching: true,
+  // Baru halaman studio yang tersedia dalam bahasa asing; /en dan lainnya diarahkan ke sana.
+  async redirects() {
+    return [{ source: "/:lang(en|es|fr|de|ja|zh|ar)", destination: "/:lang/studio", permanent: false }];
+  },
   images: {
     qualities: [75, 90],
   },
