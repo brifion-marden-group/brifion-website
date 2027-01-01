@@ -1,0 +1,80 @@
+/* Halaman /studio dan pengantarnya di homepage. Mobile first. */
+.hero { background: #0f1a2b; color: #f7f5f1; padding-block: 44px 52px; }
+.heroLayout { display: grid; gap: 32px; align-items: center; }
+.heroLayout > * { min-width: 0; }
+.heroEyebrow { font-size: 11px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: #d6bb8e; }
+.hero h1 { margin-top: 16px; font-size: clamp(34px, 4.4vw, 54px); font-weight: 500; line-height: 1.08; letter-spacing: -.045em; color: #fff; text-wrap: balance; }
+.hero h1 span { color: #d6bb8e; }
+.heroIntro { margin-top: 20px; max-width: 540px; font-size: 16px; line-height: 1.8; color: #ccd3dc; }
+.heroActions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+.gold, .ghost { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 22px; border-radius: 8px; font-size: 14px; font-weight: 600; }
+.gold { background: #d6bb8e; color: #0f1a2b; }
+.gold:hover { background: #e7cc9f; }
+.ghost { border: 1px solid #3c4b63; color: #f7f5f1; }
+.ghost:hover { border-color: #d6bb8e; color: #d6bb8e; }
+
+.reel { position: relative; border-radius: 14px; overflow: hidden; background: #172336; }
+.reel video { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+.reel button { position: absolute; right: 12px; bottom: 12px; min-height: 44px; padding: 0 16px; border-radius: 8px; background: rgba(15, 26, 43, .86); color: #fff; font-size: 13px; font-weight: 600; }
+.reel button:hover { background: #0f1a2b; }
+
+/* Film pendek */
+.films { list-style: none; margin: 0; padding: 0; display: grid; gap: 36px; }
+.film { min-width: 0; }
+.screen { position: relative; aspect-ratio: 16 / 9; border-radius: 14px; overflow: hidden; background: #0f1a2b; }
+.screen button { position: absolute; inset: 0; width: 100%; height: 100%; }
+.screen button:focus-visible { outline-offset: -4px; outline-color: #fff; }
+.screen img { width: 100%; height: 100%; object-fit: cover; transition: transform .35s ease; }
+.screen button:hover img { transform: scale(1.03); }
+.screen iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.play { position: absolute; left: 16px; bottom: 16px; display: grid; place-items: center; width: 52px; height: 52px; border-radius: 999px; background: #d6bb8e; color: #0f1a2b; }
+.play svg { width: 26px; height: 26px; }
+.duration { position: absolute; right: 16px; bottom: 16px; padding: 4px 9px; border-radius: 6px; background: rgba(15, 26, 43, .86); color: #fff; font-size: 13px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.film h3 { margin-top: 16px; font-size: 20px; font-weight: 600; letter-spacing: -.02em; color: #0f1a2b; }
+.film p { margin-top: 6px; max-width: 56ch; font-size: 15px; line-height: 1.7; color: #59616a; }
+.method { max-width: 720px; margin: 44px auto 0; text-align: center; font-size: 14px; line-height: 1.8; color: #59616a; }
+.method a { font-weight: 600; color: #0f1a2b; text-decoration: underline; text-underline-offset: 4px; }
+.method a:hover { color: #8a6a3c; }
+
+/* Klip vertikal: geser di HP, grid di layar lebar */
+.vertical { list-style: none; display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; margin-inline: -20px; padding: 0 20px 8px; scroll-padding-inline: 20px; }
+.vertical li { flex: 0 0 68%; min-width: 0; scroll-snap-align: start; }
+.vertical video { display: block; width: 100%; height: auto; aspect-ratio: 9 / 16; border-radius: 14px; background: #0f1a2b; object-fit: cover; }
+.vertical h3 { margin-top: 14px; font-size: 17px; font-weight: 600; color: #0f1a2b; }
+.vertical p { margin-top: 4px; font-size: 14px; line-height: 1.6; color: #59616a; }
+
+/* Sinematik */
+.dark { background: #0f1a2b; color: #f7f5f1; padding-block: 56px; }
+.darkHead { max-width: 640px; margin-bottom: 32px; }
+.darkHead h2 { font-size: clamp(28px, 3.4vw, 42px); font-weight: 600; line-height: 1.18; letter-spacing: -.035em; color: #fff; text-wrap: balance; }
+.darkHead p { margin-top: 14px; font-size: 16px; line-height: 1.8; color: #ccd3dc; }
+.dark .vertical h3 { color: #fff; }
+
+.services { list-style: none; margin: 0; padding: 0; display: grid; gap: 20px; }
+.services h3 { margin-bottom: 10px; }
+
+.cta { display: grid; gap: 24px; align-items: center; margin-top: 56px; padding: 32px 24px; border-radius: 18px; background: #0f1a2b; }
+.cta h2 { font-size: clamp(24px, 2.8vw, 34px); font-weight: 600; line-height: 1.2; letter-spacing: -.03em; color: #fff; text-wrap: balance; }
+.cta p { margin-top: 10px; font-size: 15px; line-height: 1.75; color: #ccd3dc; }
+.cta .heroActions { margin-top: 0; }
+
+.teaser { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; }
+.teaser img { display: block; width: 100%; height: auto; border-radius: 12px; }
+
+@media (min-width: 768px) {
+  .hero { padding-block: 68px 76px; }
+  .films { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 48px 32px; }
+  .vertical { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; overflow: visible; margin-inline: 0; padding: 0; }
+  .dark { padding-block: 96px; }
+  .vertical.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .teaser { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+  .services { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+  .cta { padding: 44px 48px; }
+}
+@media (min-width: 1024px) {
+  .heroLayout { grid-template-columns: 1fr 1.15fr; gap: 56px; }
+  .darkLayout { display: grid; grid-template-columns: 1fr 1.7fr; gap: 64px; align-items: center; }
+  .darkHead { margin-bottom: 0; }
+  .cta { grid-template-columns: 1fr auto; gap: 40px; }
+}
+@media (prefers-reduced-motion: reduce) { .screen img { transition: none; } .screen button:hover img { transform: none; } }
